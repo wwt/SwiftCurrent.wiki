@@ -83,7 +83,7 @@ class MockPresenter: Presenter {
 
 Then in our test it's just a matter of checking what our presenter reported:
 
-```
+```swift
 //slimmed down example from the example project.
     func testSelectingDeliveryLaunchesWorkflowAndSetsSelectionOnOrder() {
         let listener = WorkflowListener()
