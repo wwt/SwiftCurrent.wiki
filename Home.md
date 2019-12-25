@@ -1,5 +1,5 @@
 - [Insallation](https://github.com/Tyler-Keith-Thompson/Workflow/wiki/Installation)
-- [Why DynamicWorkflow?](https://github.com/Tyler-Keith-Thompson/Workflow/wiki/why-this-library)
+- [Why DynamicWorkflow?](https://github.com/Tyler-Keith-Thompson/Workflow/wiki/Why-This-Library%3F)
 - [Getting Started](https://github.com/Tyler-Keith-Thompson/Workflow/wiki/getting-started)
 - [Testing Your Workflows](https://github.com/Tyler-Keith-Thompson/Workflow/wiki/Testing-Your-Workflows)
 - [Advanced](https://github.com/Tyler-Keith-Thompson/Workflow/wiki/advanced)
