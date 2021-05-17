@@ -1,4 +1,4 @@
-- [Insallation](https://github.com/wwt/Workflow/wiki/Installation)
+- [Installation](https://github.com/wwt/Workflow/wiki/Installation)
 - [Why DynamicWorkflow?](https://github.com/wwt/Workflow/wiki/Why-This-Library%3F)
 - [Getting Started](https://github.com/wwt/Workflow/wiki/getting-started)
 - [Testing Your Workflows](https://github.com/wwt/Workflow/wiki/Testing-Your-Workflows)
