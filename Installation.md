@@ -12,38 +12,44 @@ Add the following line to the package dependencies
 .package(url: "https://github.com/wwt/SwiftCurrent.git", .upToNextMajor(from: "4.0.0")),
 ```
 
-## Get the correct product
+## Get the products
 
 Add the following products to your target dependencies.
-
-#### **If you want to use SwiftCurrent with UIKit**
 
 ```swift
 .product(name: "SwiftCurrent", package: "SwiftCurrent"),
 .product(name: "SwiftCurrent_UIKit", package: "SwiftCurrent")
+.product(name: "BETA_SwiftCurrent_SwiftUI", package: "SwiftCurrent")
 ```
 
-#### **Your import statements for these products will be**
+### Your import statements for these products will be
 
 ```swift
 import SwiftCurrent
 import SwiftCurrent_UIKit
+import SwiftCurrent_SwiftUI // BETA
 ```
 
 `SwiftCurrent_UIKit` will need to target a platform that supports UIKit, such as iOS or macOS with Catalyst.
 
+[BETA] `SwiftCurrent_SwiftUI` requires the minimum versions of iOS 14.0, macOS 11, tvOS 14.0, or watchOS 7.0.
 
 # CocoaPods
 
 Set up [CocoaPods](https://cocoapods.org/) for your project, then include SwiftCurrent in your dependencies by adding the following line to your `Podfile`:
 
-#### **If you want to use SwiftCurrent with UIKit**
+### To use SwiftCurrent with UIKit
 
 ```ruby
 pod 'SwiftCurrent/UIKit'
 ```
 
-#### **Your import statement will be**
+### [BETA] To use SwiftCurrent with SwiftUI
+```ruby
+pod 'SwiftCurrent/BETA_SwiftUI'
+```
+
+### Your import statement will be
 
 ```swift
 import SwiftCurrent
