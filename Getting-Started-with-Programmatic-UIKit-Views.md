@@ -1,6 +1,6 @@
 ## Overview
 
-This guide will walk you through getting a [Workflow](https://wwt.github.io/SwiftCurrent/Classes/Workflow.html) up and running in a new iOS project.  If you would like to see an existing project, clone the repo and view the `SwiftCurrentExample` scheme in `SwiftCurrent.xcworkspace`.
+This guide will walk you through getting a [Workflow](https://wwt.github.io/SwiftCurrent/Classes/Workflow.html) up and running in a new iOS project.  If you would like to see an existing project, clone the repo and view the `UIKitExample` scheme in `SwiftCurrent.xcworkspace`.
 
 The app in this guide is going to be very simple.  It consists of a screen that will launch the [Workflow](https://wwt.github.io/SwiftCurrent/Classes/Workflow.html), a screen to enter an email address, and an optional screen for when the user enters an email with `@wwt.com` in it.  Here is a preview of what the app will look like:
 
@@ -258,3 +258,26 @@ At a high level we are loading the view controller for testing (similar to befor
 <details>
 It's easy to forget to set the accessibility identifier on the button, please check that first. Second, if you don't call `loadForTesting()` your view controller doesn't make it to the window and the hit testing of `simulateTouch()` will also fail. Finally, make sure the button is visible and tappable on the simulator you are using.
 </details>
+
+## BETA Interoperability With SwiftUI
+You can use your SwiftUI `View`s that are [FlowRepresentable](https://wwt.github.io/SwiftCurrent/Protocols/FlowRepresentable.html) in your UIKit workflows. Start with your `View`
+
+```swift
+import SwiftUI
+import SwiftCurrent
+
+struct SwiftUIView: View, FlowRepresentable { // SwiftCurrent
+    weak var _workflowPointer: AnyFlowRepresentable? // SwiftCurrent
+
+    var body: some View {
+        Text("FR2")
+    }
+}
+
+```
+
+Now in your UIKit workflow simply use a HostedWorkflowItem (While in BETA, `import SwiftCurrent_SwiftUI` is necessary)
+
+```swift
+launchInto(Workflow(HostedWorkflowItem<SwiftUIView>.self)) // SwiftCurrent
+```
